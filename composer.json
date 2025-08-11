@@ -1,0 +1,58 @@
+{
+    "name": "panchodp/buttons",
+    "description": "Css minimalist buttons",
+    "type": "library",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "authors": [
+      {
+        "name": "Francisco de Pablo",
+        "email": "fcodepablo@gmail.com"
+      }
+    ],
+    "require": {
+    },
+    "require-dev": {
+      "orchestra/testbench": "^10.4",
+      "laravel/pint": "^1.23",
+      "larastan/larastan": "^3.5.0",
+      "pestphp/pest": "^3.8.2"
+    },
+    "scripts": {
+      "test": [
+        "./vendor/bin/pest"
+      ],
+      "pint": [
+        "./vendor/bin/pint"
+      ],
+      "analiyse": [
+        "./vendor/bin/phpstan analyse"
+      ],
+      "test:all": [
+        "@test","@pint","@analiyse"
+      ]
+    },
+    "autoload": {
+        "psr-4": {
+            "Panchodp\\Buttons\\": "src/"
+        }
+    },
+  "autoload-dev": {
+    "psr-4": {
+      "Panchodp\\Buttons\\Test\\": "tests"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Panchodp\\Buttons\\ButtonsServiceProvider"
+      ]
+    }
+  },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
